@@ -29,6 +29,7 @@ Business analysis, PMO and data analytics projects in Power BI, Tableau, SQL, Ex
 | Project | What it shows |
 |---|---|
 | [E-Commerce Pricing and Partner Analytics](E-Commerce%20Pricing%20and%20Partner%20Analytics%20%28SQL%2C%20Tableau%29/) | Three-layer SQL pipeline in Databricks on about 100,000 Olist orders, feeding a Tableau dashboard on seller delivery performance and price positioning (LOD expressions, context filters) |
+| [Banking Fraud and Risk Analytics Dashboard](Banking%20Fraud%20and%20Risk%20Dashboard%20%28Power%20BI%29/) | Power BI report on 10,000 transactions with a star schema and DAX measures. Tests which risk signals identify fraud (only the anomaly score does) and sets an alert threshold with a what-if simulator (0.60 catches 89% of fraud at 72% precision) |
 
 ### 🐍 Python and Machine Learning &nbsp;<img alt="Python" src="https://img.shields.io/badge/Python-7A96EA?style=flat-square&logo=python&logoColor=3A1E4A" /> <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-7A96EA?style=flat-square&logo=scikitlearn&logoColor=3A1E4A" /> <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-7A96EA?style=flat-square&logo=streamlit&logoColor=3A1E4A" />
 

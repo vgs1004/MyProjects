@@ -1,0 +1,30 @@
+{
+  "name": "Fraud Grey Red",
+  "dataColors": ["#8C8C8C", "#C0392B", "#595959", "#BFBFBF", "#E6B0AA", "#D9D9D9"],
+  "background": "#FFFFFF",
+  "foreground": "#252423",
+  "tableAccent": "#C0392B",
+  "good": "#8C8C8C",
+  "neutral": "#BFBFBF",
+  "bad": "#C0392B",
+  "textClasses": {
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 28, "color": "#252423" },
+    "title":   { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#252423" },
+    "header":  { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#252423" },
+    "label":   { "fontFace": "Segoe UI", "fontSize": 10, "color": "#595959" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#D9D9D9" } }, "radius": 6 }],
+        "dropShadow": [{ "show": false }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F3F2F1" } }, "transparency": 0 }]
+      }
+    }
+  }
+}
