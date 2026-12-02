@@ -1,29 +1,74 @@
 {
-  "name": "Fraud Grey Red",
-  "dataColors": ["#8C8C8C", "#C0392B", "#595959", "#BFBFBF", "#E6B0AA", "#D9D9D9"],
+  "name": "Fraud Navy Coral",
+  "dataColors": ["#2E6FBA", "#E4572E", "#F2A541", "#2BA6A0", "#7B61C4", "#8A94A6", "#D3366B", "#5BC0EB"],
   "background": "#FFFFFF",
-  "foreground": "#252423",
-  "tableAccent": "#C0392B",
-  "good": "#8C8C8C",
-  "neutral": "#BFBFBF",
-  "bad": "#C0392B",
+  "foreground": "#1F2A44",
+  "tableAccent": "#2E6FBA",
+  "good": "#2BA6A0",
+  "neutral": "#F2A541",
+  "bad": "#E4572E",
+  "maximum": "#E4572E",
+  "center": "#F2A541",
+  "minimum": "#2BA6A0",
   "textClasses": {
-    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 28, "color": "#252423" },
-    "title":   { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#252423" },
-    "header":  { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#252423" },
-    "label":   { "fontFace": "Segoe UI", "fontSize": 10, "color": "#595959" }
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 28, "color": "#1F2A44" },
+    "title":   { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#1F2A44" },
+    "header":  { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#1F2A44" },
+    "label":   { "fontFace": "Segoe UI", "fontSize": 10, "color": "#5B6478" }
   },
   "visualStyles": {
     "*": {
       "*": {
         "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
-        "border": [{ "show": true, "color": { "solid": { "color": "#D9D9D9" } }, "radius": 6 }],
-        "dropShadow": [{ "show": false }]
+        "border": [{ "show": true, "color": { "solid": { "color": "#E3E7EE" } }, "radius": 10 }],
+        "dropShadow": [{ "show": true, "color": { "solid": { "color": "#1F2A44" } }, "transparency": 88, "position": "Outer", "preset": "BottomRight" }],
+        "title": [{ "show": true, "fontColor": { "solid": { "color": "#1F2A44" } }, "fontSize": 12, "fontFamily": "Segoe UI Semibold" }],
+        "categoryAxis": [{ "showAxisTitle": false, "labelColor": { "solid": { "color": "#5B6478" } }, "gridlineShow": false }],
+        "valueAxis": [{ "showAxisTitle": false, "labelColor": { "solid": { "color": "#5B6478" } }, "gridlineColor": { "solid": { "color": "#E3E7EE" } }, "gridlineStyle": "dotted" }],
+        "labels": [{ "show": true, "color": { "solid": { "color": "#1F2A44" } }, "fontSize": 9 }],
+        "legend": [{ "show": true, "position": "Top", "labelColor": { "solid": { "color": "#5B6478" } } }]
       }
     },
     "page": {
       "*": {
-        "background": [{ "color": { "solid": { "color": "#F3F2F1" } }, "transparency": 0 }]
+        "background": [{ "color": { "solid": { "color": "#F4F6FA" } }, "transparency": 0 }]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [{ "color": { "solid": { "color": "#1F2A44" } }, "fontSize": 28 }],
+        "categoryLabels": [{ "show": true, "color": { "solid": { "color": "#5B6478" } }, "fontSize": 10 }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "header": [{ "fontColor": { "solid": { "color": "#5B6478" } }, "textSize": 9 }],
+        "items": [{ "fontColor": { "solid": { "color": "#1F2A44" } }, "textSize": 10 }]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "columnHeaders": [{ "fontColor": { "solid": { "color": "#FFFFFF" } }, "backColor": { "solid": { "color": "#1F2A44" } }, "fontSize": 10 }],
+        "values": [{ "fontColorPrimary": { "solid": { "color": "#1F2A44" } }, "backColorPrimary": { "solid": { "color": "#FFFFFF" } }, "fontColorSecondary": { "solid": { "color": "#1F2A44" } }, "backColorSecondary": { "solid": { "color": "#F4F6FA" } }, "fontSize": 10 }]
+      }
+    },
+    "textbox": {
+      "*": {
+        "background": [{ "show": false }],
+        "border": [{ "show": false }],
+        "dropShadow": [{ "show": false }]
+      }
+    },
+    "shape": {
+      "*": {
+        "dropShadow": [{ "show": false }],
+        "border": [{ "show": false }]
+      }
+    },
+    "actionButton": {
+      "*": {
+        "dropShadow": [{ "show": false }],
+        "border": [{ "show": false }]
       }
     }
   }
